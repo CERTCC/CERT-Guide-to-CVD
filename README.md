@@ -11,7 +11,7 @@ Please see the [CONTRIBUTING.md](CONTRIBUTING.md) file for more information.
 
 Versioned, registry-oriented agent skills for assisting humans with coordinated vulnerability disclosure (CVD). The repository defines three cooperating capabilities: CSAF vulnerability reporting, SSVC evaluation, and Vultron case operations.
 
-**Status:** early draft, version `0.1.0`. The skill contracts are usable as design artifacts, but the OASF records are publication candidates, not yet validated or ready to publish. No public repository URL, owner identity, license, or OASF taxonomy IDs have been selected.
+**Status:** early draft, version `0.1.1`. The skill contracts are usable as design artifacts, but the OASF records are publication candidates, not yet validated or ready to publish. No public repository URL, owner identity, license, or OASF taxonomy IDs have been selected.
 
 ## Design goals
 
@@ -43,7 +43,7 @@ Versioned, registry-oriented agent skills for assisting humans with coordinated 
 
 Read each `SKILL.md` as the portable agent instructions. Before using a skill against a real case, configure the organization's identity, disclosure policy, sharing controls, approval rules, SSVC decision models, and service endpoints. Never use example identities or example.org locators in production.
 
-For CSAF authoring and validation, the [csaf Python package](https://pypi.org/project/csaf/) provides CLI, API, and MCP capabilities. Discover the installed package version and available MCP tools at runtime; use its validator as a structural and conformance check, not as proof that the underlying claims are true.
+For CSAF authoring and validation, the [`csaf` Python package](https://pypi.org/project/csaf/) provides a CLI, Python API, and an MCP server started with `csaf serve mcp`. Its resources include schemas, test catalogs, and a CSAF authoring skill; run `csaf agent skill eject DIR` to write that skill into a directory the agent host can discover. The CSAF reporter skill describes how an MCP-capable local LLM host can connect, discover the installed server's actual tools/resources, and use the companion skill alongside this project's Profile 9 and CVD guidance. Use validation as a structural and conformance check, not as proof that the underlying claims are true.
 
 ## Versioning and publication
 
