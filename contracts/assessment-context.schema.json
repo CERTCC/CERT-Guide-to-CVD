@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/agentic-cvd-skills/contracts/assessment-context/0.1.0/schema.json",
+  "title": "CVD Assessment Context (proposal)",
+  "description": "Project-local metadata for confidence and evidence provenance. This is not part of SSVC Selection List 2.0.0 and is not yet a registered CSAF extension.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "assessment_id": {"type": "string", "minLength": 1},
+    "assessor_role": {"enum": ["finder", "vendor", "coordinator", "other"]},
+    "assessed_at": {"type": "string", "format": "date-time"},
+    "confidence_level": {"enum": ["high", "moderate", "low", "unknown"]},
+    "confidence_rationale": {"type": "string", "minLength": 1},
+    "evidence_refs": {"type": "array", "items": {"type": "string", "format": "uri-reference"}, "uniqueItems": true},
+    "known_conflicts": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+  },
+  "required": ["assessment_id", "assessor_role", "assessed_at", "confidence_level", "confidence_rationale", "evidence_refs"]
+}

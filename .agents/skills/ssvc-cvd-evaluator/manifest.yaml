@@ -1,0 +1,19 @@
+skill_name: ssvc-cvd-evaluator
+skill_version: 0.1.0
+status: draft
+standards:
+  csaf: 2.1
+  ssvc_selection_list: 2.0.0
+requested_decision_points:
+  - Technical Impact
+  - Automatable
+  - Supplier Cardinality
+  - Public Safety Impact
+  - Exploitation
+personas:
+  - Finder
+  - Vendor
+  - Coordinator
+human_approval_required_for:
+  - changing-a-published-assessment
+  - publishing-an-evaluation

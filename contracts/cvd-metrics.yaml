@@ -1,0 +1,44 @@
+contract_name: CVD case progress metrics
+contract_version: 0.1.0
+status: proposal
+purpose: >-
+  Define reproducible candidate measurements for workflow review and capability routing.
+  These are project metrics, not SSVC decision points or published industry benchmarks.
+requirements:
+  - Every event timestamp must be timezone-aware RFC 3339.
+  - Every result must identify its event source, case, product scope, and calculation version.
+  - Missing start/end events must produce an explicit unavailable result, never an imputed zero.
+  - Metrics must not be used as a standalone quality or performance score for a person or organization.
+metrics:
+  - id: dwell-time
+    unit: seconds
+    definition: Elapsed time between two explicitly named lifecycle events.
+    calculation: end_event.timestamp - start_event.timestamp
+    required_fields: [case_id, start_event_id, end_event_id, calculation_version]
+    example_intervals:
+      - report_received_to_report_validated
+      - vendor_aware_to_fix_ready
+      - fix_ready_to_fix_deployed
+      - coordinator_request_to_recipient_acknowledgment
+  - id: information-gain
+    unit: validated_claims
+    definition: Count of new, non-duplicate, decision-relevant facts accepted into the case during the window.
+    calculation: count(distinct accepted_claim_id)
+    required_fields: [case_id, window_start, window_end, accepted_claim_ids, validation_actor]
+  - id: information-velocity
+    unit: validated_claims_per_hour
+    definition: Rate of accepted information gain over a stated time window.
+    calculation: information_gain / elapsed_window_hours
+    required_fields: [case_id, window_start, window_end, accepted_claim_ids]
+  - id: information-productivity
+    unit: accepted_outputs_per_effort_hour
+    definition: Number of accepted work products per recorded human or agent effort hour.
+    calculation: count(accepted_output_id) / recorded_effort_hours
+    required_fields: [case_id, accepted_output_ids, effort_hours, effort_source]
+    note: Compare only workflows with comparable output and effort accounting.
+  - id: information-spread
+    unit: authorized_recipients_reached / intended_recipients
+    definition: Fraction of authorized, intended case participants with a recorded delivery or acknowledgment for a specific update.
+    calculation: count(distinct authorized_recipient_with_delivery) / count(distinct authorized_intended_recipient)
+    required_fields: [case_id, update_id, intended_recipient_ids, delivery_or_ack_action_ids]
+    note: A larger audience is not inherently better; sharing restrictions and embargo terms govern the intended set.

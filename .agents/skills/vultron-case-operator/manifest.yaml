@@ -1,0 +1,17 @@
+skill_name: vultron-case-operator
+skill_version: 0.1.0
+status: draft
+standards:
+  csaf: 2.1
+  profile: 9
+  vultron: upstream-protocol-version-to-be-pinned
+capabilities:
+  - inspect-case-and-participant-state
+  - recommend-next-authorized-capability
+  - calculate-versioned-cvd-timing-metrics
+  - prepare-csaf-case-updates
+human_approval_required_for:
+  - embargo-agreement-or-change
+  - external-vendor-or-researcher-contact
+  - fix-deployment-claim
+  - public-disclosure

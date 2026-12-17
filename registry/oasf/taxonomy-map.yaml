@@ -1,0 +1,24 @@
+oasf_schema_version: 1.1.0
+status: unresolved
+notice: >-
+  Populate IDs and canonical names using the official OASF 1.1.0 taxonomy API.
+  Do not copy IDs from older OASF versions or assign a custom taxonomy name as if it were registered.
+proposed_agent_capabilities:
+  - agent: csaf-vulnerability-reporter
+    capability: prepare-and-validate-csaf-profile-9-vulnerability-reports
+    oasf_skill: null
+    oasf_skill_id: null
+    oasf_domain: null
+    oasf_domain_id: null
+  - agent: ssvc-cvd-evaluator
+    capability: perform-versioned-vulnerability-risk-evaluation
+    oasf_skill: null
+    oasf_skill_id: null
+    oasf_domain: null
+    oasf_domain_id: null
+  - agent: vultron-case-operator
+    capability: coordinate-vulnerability-disclosure-case-workflows
+    oasf_skill: null
+    oasf_skill_id: null
+    oasf_domain: null
+    oasf_domain_id: null
