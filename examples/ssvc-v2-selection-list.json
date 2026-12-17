@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "2.0.0",
+  "timestamp": "2026-12-17T12:00:00Z",
+  "target_ids": ["CVE-1900-1234"],
+  "selections": [
+    {
+      "namespace": "ssvc",
+      "key": "SC",
+      "version": "1.0.0",
+      "values": [
+        {"key": "M"}
+      ]
+    }
+  ]
+}
