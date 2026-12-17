@@ -7,7 +7,7 @@ Use an agent as an assistant operating within a defined role, approved data acce
 ## Where agents can help
 
 | CVD participant | Useful assistance | Decisions to keep with an authorized person |
-|---|---|---|
+| --- | --- | --- |
 | Finder or researcher | Organize observations, compare a report with an intake checklist, draft a vulnerability description, prepare evidence references, and identify unknowns. | Confirming the finding, choosing recipients, and sending a report. |
 | Vendor or supplier | Map reported products to an inventory, coordinate engineering questions, draft assessment updates, and prepare remediation status. | Confirming affected versions, approving fix claims, and agreeing to disclosure terms. |
 | Coordinator or PSIRT | Summarize case history, detect unanswered requests, prepare status updates, identify possible duplicate reports, and track upcoming dates. | Setting case direction, deciding escalation, authorizing external communication, and coordinating publication. |

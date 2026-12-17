@@ -13,7 +13,7 @@ A skill is not a guarantee that the agent will be correct, authorized, or safe. 
 ## Three cooperating CVD skills
 
 | Skill | Purpose | Typical result |
-|---|---|---|
+| --- | --- | --- |
 | CSAF vulnerability reporter | Turn supplied findings and updates into a structured CSAF 2.1 Profile 9 report; maintain SSVC metrics and attributable action history where applicable. | A draft report, validation findings, and a list of missing or unresolved fields. |
 | SSVC evaluator | Gather evidence for configured SSVC decision points and prepare a timestamped, attributable evaluation. | An SSVC Selection List with sources and questions for reviewer attention. |
 | Vultron case operator | Interpret the current coordination state and recommend a suitable next human or agent capability. | A proposed next step, responsible actor, due date or timing signal, and state update for review. |
