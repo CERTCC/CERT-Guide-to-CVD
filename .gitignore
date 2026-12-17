@@ -3,3 +3,6 @@ __pycache__/
 .env
 .DS_Store
 *.py[cod]
+tmp/*
+venv*
+.venv*
