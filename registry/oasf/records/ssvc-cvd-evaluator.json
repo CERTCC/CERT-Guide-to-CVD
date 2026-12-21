@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.1.0",
+  "name": "example.org/agents/ssvc-cvd-evaluator",
+  "version": "v0.1.0",
+  "authors": ["Project maintainers — replace before publication"],
+  "created_at": "2026-12-17T00:00:00Z",
+  "description": "Draft OASF record for a role-aware agent persona that creates evidence-backed, timestamped SSVC Selection List evaluations for CVD cases.",
+  "skills": [],
+  "domains": [],
+  "modules": [],
+  "locators": [
+    {
+      "type": "source_code",
+      "urls": ["https://example.org/agentic-cvd-skills/tree/main/.agents/skills/ssvc-cvd-evaluator"]
+    }
+  ]
+}

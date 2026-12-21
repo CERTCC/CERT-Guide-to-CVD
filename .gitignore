@@ -1,1 +1,8 @@
+__pycache__/
+.venv/
+.env
+.DS_Store
+*.py[cod]
 tmp/*
+venv*
+.venv*

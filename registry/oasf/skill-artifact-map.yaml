@@ -1,0 +1,22 @@
+oasf_schema_version: 1.1.0
+status: draft
+artifacts:
+  - skill_name: csaf-vulnerability-reporter
+    skill_version: 0.1.0
+    skill_file: .agents/skills/csaf-vulnerability-reporter/SKILL.md
+    oasf_module: core/language_model/agentskills
+    module_status: pending-official-schema-validation
+  - skill_name: ssvc-cvd-evaluator
+    skill_version: 0.1.0
+    skill_file: .agents/skills/ssvc-cvd-evaluator/SKILL.md
+    oasf_module: core/language_model/agentskills
+    module_status: pending-official-schema-validation
+  - skill_name: vultron-case-operator
+    skill_version: 0.1.0
+    skill_file: .agents/skills/vultron-case-operator/SKILL.md
+    oasf_module: core/language_model/agentskills
+    module_status: pending-official-schema-validation
+notes:
+  - Generate the OASF Agent Skills module from the actual SKILL.md artifacts using the schema's exact manifest format.
+  - Add taxonomy identifiers only after resolving them from OASF schema 1.1.0.
+  - Add an integration/mcp module only when a reviewed server and installation configuration exist.
