@@ -55,6 +55,12 @@ nav:
       - Multi-Party CVD: 'howto/coordination/mpcvd.md'
       - Response Pacing and Synchronization:  'howto/coordination/response_pacing.md'
       - Somebody Stops Responding: 'howto/coordination/somebody_stops_replying.md'
+    - CVD and AI:
+      - 'howto/cvd-ai/index.md'
+      - CVD AI Agents: 'howto/cvd-ai/agents.md'
+      - Agentic Skills: 'howto/cvd-ai/agent-skills.md'
+      - Connecting the dots: 'howto/cvd-ai/ssvc-vultron-csaf.md'
+      - Customizing AI: 'howto/cvd-ai/customizing.md'
     - Embargoes:
       - Maintaining Pre-Disclosure Confidentiality: 'howto/coordination/maintaining_secrecy.md'
       - Disclosure Timing: 'howto/coordination/disclosure_timing.md'
